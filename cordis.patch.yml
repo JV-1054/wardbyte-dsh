@@ -1,0 +1,8 @@
+# dsh-wardbyte bundle patch: mounts the plugin for every session.
+# Config keys (pythonPath, workerPath, startupTimeoutMs, toolTimeoutMs,
+# restrictedDirs, notesDir) and their
+# defaults are documented in README.md#configuration.
+- insert:
+    - id: dsh-wardbyte
+      name: dsh-wardbyte
+      config: {}

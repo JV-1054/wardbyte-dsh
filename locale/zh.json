@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Wardbyte",
+    "description": "在 Harness 里做二进制分析：26 个工具、一个常驻 worker，需先装 Python 核心。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Wardbyte",
+    "description": "Binary analysis inside the harness: 26 tools, one warm worker, Python core required."
+  }
+}
